@@ -1,0 +1,100 @@
+:root {
+  /* Brand Colors - Academic/Professional Theme */
+  --primary: 222 47% 11%;     /* Deep Navy #0f172a */
+  --primary-light: 217 33% 17%; /* Lighter Navy #1e293b */
+  --accent: 217 91% 60%;      /* Bright Blue #3b82f6 */
+  --accent-foreground: 210 40% 98%;
+
+  /* Status Colors */
+  --success: 142 71% 45%;    /* #22c55e */
+  --warning: 38 92% 50%;     /* #f59e0b */
+  --danger: 0 84% 60%;       /* #ef4444 */
+
+  /* Surface Colors */
+  --background: 210 40% 98%; /* Off-white #f8fafc */
+  --card: 0 0% 100%;         /* White #ffffff */
+  --border: 214 32% 91%;     /* Light Grey #e2e8f0 */
+  
+  /* Text Colors */
+  --foreground: 222 47% 11%;    /* Dark Text #0f172a */
+  --muted: 215 16% 47%;         /* Muted Text #64748b */
+
+  /* Spacing & Radius */
+  --radius: 0.75rem;
+  --header-height: 4rem;
+  --sidebar-width: 16rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Utilities */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: hsl(var(--primary));
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: hsl(var(--primary-light));
+  transform: translateY(-1px);
+}
+
+.card {
+  background-color: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  border: 1px solid hsl(var(--border));
+  background-color: hsl(var(--card));
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+}
+
+.input:focus {
+  outline: none;
+  border-color: hsl(var(--accent));
+  box-shadow: 0 0 0 2px hsl(var(--accent) / 0.1);
+}

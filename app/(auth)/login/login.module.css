@@ -1,0 +1,41 @@
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(var(--background));
+    padding: 1rem;
+}
+
+.loginCard {
+    background: hsl(var(--card));
+    padding: 3rem;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 2.5rem;
+}
+
+.header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: hsl(var(--primary));
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.025em;
+}
+
+.header p {
+    color: hsl(var(--muted));
+    font-size: 0.95rem;
+}
+
+.footer {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+    color: hsl(var(--muted));
+}

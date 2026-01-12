@@ -1,0 +1,207 @@
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: hsl(var(--foreground));
+}
+
+.header p {
+    color: hsl(var(--muted));
+}
+
+.form {
+    background: hsl(var(--card));
+    padding: 2rem;
+    border-radius: var(--radius);
+    border: 1px solid hsl(var(--border));
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+    margin-bottom: 2rem;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+    color: hsl(var(--foreground));
+}
+
+.input,
+.textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border-radius: var(--radius);
+    border: 1px solid hsl(var(--border));
+    font-size: 0.95rem;
+    background-color: hsl(var(--background));
+    font-family: inherit;
+    transition: border-color 0.2s;
+}
+
+.input:focus,
+.textarea:focus {
+    outline: none;
+    border-color: hsl(var(--accent));
+    box-shadow: 0 0 0 2px hsl(var(--accent) / 0.1);
+}
+
+.textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Upload Section */
+.uploadSection {
+    display: flex;
+    flex-direction: column;
+}
+
+.uploadBox {
+    border: 2px dashed hsl(var(--border));
+    border-radius: var(--radius);
+    min-height: 300px;
+    position: relative;
+    transition: all 0.2s;
+    background-color: hsl(var(--background));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.fileInput {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+.uploadPlaceholder {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: hsl(var(--muted));
+    padding: 2rem;
+}
+
+.uploadPlaceholder:hover {
+    background-color: hsl(var(--accent) / 0.05);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.hint {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+    opacity: 0.7;
+}
+
+.previewContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.previewImage {
+    width: 100%;
+    height: 250px;
+    /* Fixed height for consistency */
+    object-fit: cover;
+}
+
+.changePhotoBtn {
+    text-align: center;
+    padding: 0.75rem;
+    background: hsl(var(--card));
+    border-top: 1px solid hsl(var(--border));
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.changePhotoBtn:hover {
+    background: hsl(var(--background));
+}
+
+.errorBox {
+    border-color: hsl(var(--danger));
+    background-color: hsl(var(--danger) / 0.05);
+}
+
+.successBox {
+    border-color: hsl(var(--success));
+}
+
+.locationBadge {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background-color: hsl(var(--success) / 0.1);
+    color: hsl(var(--success));
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: flex-start;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.locationBadge small {
+    font-weight: normal;
+    opacity: 0.9;
+}
+
+.errorMessage {
+    margin-top: 1rem;
+    color: hsl(var(--danger));
+    font-size: 0.9rem;
+    padding: 0.75rem;
+    background-color: hsl(var(--danger) / 0.1);
+    border-radius: var(--radius);
+}
+
+.actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-end;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .uploadBox {
+        min-height: 200px;
+    }
+}

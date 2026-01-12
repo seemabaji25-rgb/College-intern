@@ -1,0 +1,143 @@
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.backBtn {
+    background: none;
+    border: none;
+    color: hsl(var(--muted));
+    cursor: pointer;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    padding: 0;
+}
+
+.backBtn:hover {
+    color: hsl(var(--foreground));
+}
+
+.headerContent {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.headerContent h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.subtitle {
+    color: hsl(var(--muted));
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+.section {
+    margin-bottom: 1.5rem;
+}
+
+.section h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    color: hsl(var(--muted));
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+}
+
+.studentName {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.activityBox {
+    background-color: hsl(var(--background));
+    padding: 1rem;
+    border-radius: var(--radius);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* Side Column */
+.imageSection {
+    margin-bottom: 1rem;
+}
+
+.imagePlaceholder {
+    aspect-ratio: 4/3;
+    background-color: hsl(var(--muted) / 0.1);
+    border-radius: var(--radius);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: hsl(var(--muted));
+    font-size: 1.2rem;
+}
+
+.locationMeta {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: hsl(var(--muted));
+}
+
+.actionCard {
+    margin-top: 1.5rem;
+}
+
+.commentBox {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+    min-height: 80px;
+    font-family: inherit;
+    font-size: 0.9rem;
+}
+
+.actionButtons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.75rem;
+    border-radius: var(--radius);
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btnApprove {
+    background-color: hsl(var(--success));
+    color: white;
+}
+
+.btnReject {
+    background-color: hsl(var(--danger));
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

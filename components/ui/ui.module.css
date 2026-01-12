@@ -1,0 +1,92 @@
+/* Card */
+.card {
+    background-color: hsl(var(--card));
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+    overflow: hidden;
+}
+
+.cardHeader {
+    padding: 1.5rem 1.5rem 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.cardTitle {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: hsl(var(--foreground));
+}
+
+.cardContent {
+    padding: 1.5rem;
+    padding-top: 0;
+}
+
+/* Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badgeSuccess {
+    background-color: hsl(var(--success) / 0.15);
+    color: hsl(var(--success));
+}
+
+.badgeWarning {
+    background-color: hsl(var(--warning) / 0.15);
+    color: hsl(var(--warning));
+}
+
+.badgeDanger {
+    background-color: hsl(var(--danger) / 0.15);
+    color: hsl(var(--danger));
+}
+
+.badgeNeutral {
+    background-color: hsl(var(--muted) / 0.15);
+    color: hsl(var(--muted));
+}
+
+/* Map Preview */
+.mapContainer {
+    margin-top: 1rem;
+    border: 1px solid hsl(var(--border));
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.mapPlaceholder {
+    height: 200px;
+    background-color: hsl(var(--muted) / 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: hsl(var(--muted));
+    font-weight: 500;
+}
+
+.mapLink {
+    display: block;
+    text-align: center;
+    padding: 0.75rem;
+    background-color: hsl(var(--card));
+    font-size: 0.9rem;
+    color: hsl(var(--accent));
+    border-top: 1px solid hsl(var(--border));
+    text-decoration: none;
+}
+
+.mapLink:hover {
+    background-color: hsl(var(--background));
+}
