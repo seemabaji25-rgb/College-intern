@@ -1,5 +1,5 @@
 import React from 'react';
-import styles from './ui.module.css';
+import styles from '../ui/ui.module.css';
 
 export function MapPreview({ lat, lng }) {
     if (!lat || !lng) return null;
